@@ -1,0 +1,565 @@
+{
+  "info": {
+    "_postman_id": "ad6d722d-c1c1-4e60-9770-8edd4f9679a9",
+    "name": "Automation Exercise Website",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "55408160",
+    "_collection_link": "https://go.postman.co/collection/55408160-ad6d722d-c1c1-4e60-9770-8edd4f9679a9?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get All Product List",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://automationexercise.com/api/productsList",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "productsList"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Post To All Product List",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "https://automationexercise.com/api/productsList",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "productsList"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get All Brands",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://automationexercise.com/api/brandsList",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "brandsList"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Put The All Brands List",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "https://automationexercise.com/api/brandsList",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "brandsList"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Post To Search Product",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "search_product",
+              "value": "top",
+              "type": "text",
+              "uuid": "d36e99ed-41ea-44cc-b926-8a7eed8ebafb"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/searchProduct",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "searchProduct"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Post Without Search_Product",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/searchProduct",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "searchProduct"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Post To Verify Login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "Email",
+              "value": "paulmadhura97@gnail.com",
+              "type": "text",
+              "uuid": "7ea09771-df6a-472f-806b-86f8edc52bee"
+            },
+            {
+              "key": "password",
+              "value": "Madhura@25",
+              "type": "text",
+              "uuid": "ab700aea-eaad-4a98-865e-5f454e28bc14"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/verifyLogin",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "verifyLogin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Post Without Parameter",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "\n",
+              "value": "",
+              "type": "text",
+              "uuid": "b5653784-88be-4669-8481-514e3bf9413a"
+            },
+            {
+              "key": "password",
+              "value": "Madhura12",
+              "type": "text",
+              "uuid": "cb89748a-47d4-47cc-abd0-50961b04f6d7"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/verifyLogin",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "verifyLogin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete To Verify Login",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://automationexercise.com/api/verifyLogin",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "verifyLogin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Post To Verify Login With Invalid Details",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "Email",
+              "value": "madhu@gmail.com",
+              "type": "text",
+              "uuid": "d342b86c-0e19-44ab-befa-cbf4e4a97adc"
+            },
+            {
+              "key": "password",
+              "value": "Madhu12345",
+              "type": "text",
+              "uuid": "5e3276ff-8958-47ad-8627-f2ed9166c7be"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/verifyLogin",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "verifyLogin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create User Account",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "Madhura ",
+              "type": "text",
+              "uuid": "392bc383-3456-4671-a8c0-e964e7522c35"
+            },
+            {
+              "key": "email",
+              "value": "paulmadhura@gmail.com",
+              "type": "text",
+              "uuid": "95fd5fad-e4b2-4a49-91cb-39e6b64b69cb"
+            },
+            {
+              "key": "password",
+              "value": "Madhura@25",
+              "type": "text",
+              "uuid": "2e8b8500-d143-4875-b3bb-f02938cc3393"
+            },
+            {
+              "key": "title",
+              "value": "Ms.",
+              "type": "text",
+              "uuid": "cc003932-e3e7-4e4b-8b43-88c6728d945a"
+            },
+            {
+              "key": "birth_date",
+              "value": "25-06-2004",
+              "type": "text",
+              "uuid": "297486f6-1c2c-48d2-82bd-12eb3bb91fd4"
+            },
+            {
+              "key": "firstname",
+              "value": "Madhura",
+              "type": "text",
+              "uuid": "f7f9bda2-9afd-41f3-b5eb-390dbb8961f5"
+            },
+            {
+              "key": "lastname",
+              "value": "paul",
+              "type": "text",
+              "uuid": "d17143ee-d5ff-450a-9ef7-4803bcf45fef"
+            },
+            {
+              "key": "mobile_number",
+              "value": "9552726428",
+              "type": "text",
+              "uuid": "0e62c1e2-e646-4398-8130-1640b5864d1d"
+            },
+            {
+              "key": "address",
+              "value": "pune",
+              "type": "text",
+              "uuid": "7af2ef8e-546b-4c7a-8161-8e4c4e101978"
+            },
+            {
+              "key": "address1",
+              "value": "pune",
+              "type": "text",
+              "uuid": "9bc884a1-289c-4c78-922d-6fdc911441e9"
+            },
+            {
+              "key": "country",
+              "value": "India",
+              "type": "text",
+              "uuid": "4cf4f92f-e831-4ed6-8e1b-6d952614d525"
+            },
+            {
+              "key": "state",
+              "value": "Maharastra",
+              "type": "text",
+              "uuid": "e4af9f98-c012-43cb-be8a-e30d09ba5c26"
+            },
+            {
+              "key": "city",
+              "value": "pune",
+              "type": "text",
+              "uuid": "d9e9adf8-7449-423a-aa67-124f6ad515a1"
+            },
+            {
+              "key": "zipcode",
+              "value": "413507",
+              "type": "text",
+              "uuid": "93289366-0d61-4fc8-a4d1-7c056236235e"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/createAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "createAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete User Account",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "email",
+              "value": "paulmadhura97@gmail.com",
+              "type": "text",
+              "uuid": "f0192385-ff68-451b-aafb-77b9609309c2"
+            },
+            {
+              "key": "password",
+              "value": "Madhura@25",
+              "type": "text",
+              "uuid": "a7025abe-5675-41c2-a172-2f53a5c2e9f3"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/deleteAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "deleteAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update User",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "Madhura",
+              "type": "text",
+              "uuid": "0ea2ead2-2fbe-4e20-b760-271710a9a16f"
+            },
+            {
+              "key": "email",
+              "value": "paulmadhura@gmail.com\n",
+              "type": "text",
+              "uuid": "8fb5a8d2-8aeb-432e-8825-16b234286d50"
+            },
+            {
+              "key": "title",
+              "value": "miss",
+              "type": "text",
+              "uuid": "355fc4a0-20b2-4c8c-aec5-2f3fce7113d6"
+            },
+            {
+              "key": "birth_date",
+              "value": "25-06-2004",
+              "type": "text",
+              "uuid": "f5e27f4a-0960-4f52-a33a-514b81ee2e31"
+            },
+            {
+              "key": "firstname",
+              "value": "Madhura",
+              "type": "text",
+              "uuid": "73aa45bd-0bf1-4814-ae75-2b412b8d6e89"
+            },
+            {
+              "key": "lastname",
+              "value": "Paul",
+              "type": "text",
+              "uuid": "a0486150-42c5-496e-be91-eddbe1e4ec2e"
+            },
+            {
+              "key": "mobile_number",
+              "value": "9552726428",
+              "type": "text",
+              "uuid": "74826a54-2345-497e-9a91-0dba1f4ebd2d"
+            },
+            {
+              "key": "country",
+              "value": "pune",
+              "type": "text",
+              "uuid": "3caa0469-ee69-4da7-ac4f-ba3ba29c294f"
+            },
+            {
+              "key": "state",
+              "value": "Maharashtra",
+              "type": "text",
+              "uuid": "d185e84c-f53d-4466-8749-d4d4e25dad06"
+            },
+            {
+              "key": "city",
+              "value": "pune",
+              "type": "text",
+              "uuid": "252cab22-57a1-4413-8c3d-98a5faa0b3fa"
+            },
+            {
+              "key": "Address",
+              "value": "pune",
+              "type": "text",
+              "uuid": "3d1b7bdc-c2ee-4d86-ac15-c562c20829f5"
+            },
+            {
+              "key": "Address1",
+              "value": "pune",
+              "type": "text",
+              "uuid": "03728c69-46df-448f-bec7-ce3bb671f066"
+            },
+            {
+              "key": "zipcode",
+              "value": "413507",
+              "type": "text",
+              "uuid": "9c471274-a0cb-4d9a-8449-19c37513ffb6"
+            },
+            {
+              "key": "password",
+              "value": "Madhura@25",
+              "type": "text",
+              "uuid": "9fed5718-1747-47e9-b0dd-cc853801aed4"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/updateAccount",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "updateAccount"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get User Detailed By email",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "https://automationexercise.com/api/getUserDetailByEmail?email=paulmadhura97@gmail.com",
+          "protocol": "https",
+          "host": [
+            "automationexercise",
+            "com"
+          ],
+          "path": [
+            "api",
+            "getUserDetailByEmail"
+          ],
+          "query": [
+            {
+              "key": "email",
+              "value": "paulmadhura97@gmail.com"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
